@@ -1,0 +1,179 @@
+                                     
+---------------------------  --------
+Number of Observations Read        60
+Number of Observations Used        60
+
+                  Response Profile                  
+  Probability modeled is LOAN_APPROVAL_STATUS='Y'   
+
+Ordered Value  LOAN_APPROVAL_STATUS  Total Frequency
+-------------  --------------------  ---------------
+            1  N                                  22
+            2  Y                                  38
+
+           Class Level Information           
+
+Class             Levels  Values             
+--------------  --------  -------------------
+GENDER                 3   Female Male       
+MARITAL_STATUS         2  Married Not Married
+EMPLOYMENT             3   No Yes            
+LOAN_LOCATION          3  City Town Village  
+
+                                    
+------------------------------------
+WARNING: The model did not converge.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: LOAN_APPROVAL_STATUS
+
+Criterion     Value
+---------  --------
+AIC         145.264
+-2 Log L     33.264
+SC          262.547
+
+                Analysis of Maximum Likelihood Estimates                 
+
+Parameter           Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+------------------  --------  --------------  ---------------  ----------
+Intercept             3.8997         10.1482           0.1477      0.7008
+GENDER                0.5969          9.0342           0.0044      0.9473
+GENDER               -1.1122          2.4607           0.2043      0.6513
+MARITAL_STATUS        0.9280          2.5373           0.1338      0.7146
+EMPLOYMENT           -1.9576          5.1612           0.1439      0.7045
+EMPLOYMENT           -1.5003          4.2601           0.1240      0.7247
+CANDIDATE_INCOME      0.0002          0.0010           0.0342      0.8533
+LOAN_LOCATION        -0.9857          6.8508           0.0207      0.8856
+LOAN_LOCATION         0.9738          4.9468           0.0388      0.8439
+loan_amount[T.100]   -0.9595          3.4954           0.0753      0.7837
+loan_amount[T.104]   -1.9160          6.3618           0.0907      0.7633
+loan_amount[T.106]   -4.4507          8.5124           0.2734      0.6011
+loan_amount[T.109]    0.1542          4.6617           0.0011      0.9736
+loan_amount[T.110]   -0.7532          2.7812           0.0734      0.7865
+loan_amount[T.112]   -2.7291          3.4019           0.6436      0.4224
+loan_amount[T.114]   -2.4417          4.5801           0.2842      0.5940
+loan_amount[T.115]    0.1363          4.6343           0.0009      0.9765
+loan_amount[T.116]   -2.9689          5.8673           0.2561      0.6128
+loan_amount[T.120]    0.0110          2.8752           0.0000      0.9970
+loan_amount[T.122]   -2.3161          4.3938           0.2779      0.5981
+loan_amount[T.125]    0.1860          3.0093           0.0038      0.9507
+loan_amount[T.128]   -3.8588          8.7004           0.1967      0.6574
+loan_amount[T.133]   -3.9133          8.8970           0.1935      0.6601
+loan_amount[T.134]   -2.6999          3.4714           0.6049      0.4367
+loan_amount[T.135]   -3.6408          7.9739           0.2085      0.6480
+loan_amount[T.141]   -0.0021          3.1860           0.0000      0.9995
+loan_amount[T.144]   -0.3378          2.6325           0.0165      0.8979
+loan_amount[T.151]   -5.6083          8.4781           0.4376      0.5083
+loan_amount[T.158]   -3.0471          5.9818           0.2595      0.6105
+loan_amount[T.168]   -0.5728          3.1256           0.0336      0.8546
+loan_amount[T.17]    -0.0878          3.6567           0.0006      0.9808
+loan_amount[T.180]   -1.3027          5.5033           0.0560      0.8129
+loan_amount[T.184]    0.3265          3.0966           0.0111      0.9160
+loan_amount[T.191]   -5.0278          9.5901           0.2749      0.6001
+loan_amount[T.200]   -0.4057          3.0752           0.0174      0.8951
+loan_amount[T.201]   -3.7292          7.0259           0.2817      0.5956
+loan_amount[T.267]   -2.3260          5.4835           0.1799      0.6714
+loan_amount[T.286]   -2.9920          9.4020           0.1013      0.7503
+loan_amount[T.315]   -0.9220          3.9618           0.0542      0.8160
+loan_amount[T.320]   -4.3492         13.0567           0.1110      0.7391
+loan_amount[T.349]   -6.3121         11.4598           0.3034      0.5818
+loan_amount[T.35]    -1.3824          4.5179           0.0936      0.7596
+loan_amount[T.44]    -0.8672          3.7807           0.0526      0.8186
+loan_amount[T.47]     0.7504          4.2654           0.0309      0.8604
+loan_amount[T.66]    -1.8929          5.5795           0.1151      0.7344
+loan_amount[T.70]    -0.4284          3.0665           0.0195      0.8889
+loan_amount[T.74]    -1.6914          3.4554           0.2396      0.6245
+loan_amount[T.75]    -1.6732          5.8391           0.0821      0.7745
+loan_amount[T.76]     0.8678          4.3583           0.0396      0.8422
+loan_amount[T.80]    -1.7690          3.2697           0.2927      0.5885
+loan_amount[T.88]     1.5742          4.3204           0.1328      0.7156
+loan_amount[T.95]    -0.2731          3.2205           0.0072      0.9324
+loan_amount[T.96]    -2.1966          4.3094           0.2598      0.6102
+loan_amount[T.97]    -2.2998          4.3767           0.2761      0.5993
+loan_history[T.0]    -2.8964          3.9950           0.5257      0.4684
+loan_history[T.1]    -1.3881          4.3791           0.1005      0.7513
+
+                          Odds Ratio Estimates                          
+
+Effect              Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+------------------  --------------  -----------------  -----------------
+GENDER                       1.817              0.000       88956675.511
+GENDER                       0.329              0.003             40.881
+MARITAL_STATUS               2.529              0.018            365.387
+EMPLOYMENT                   0.141              0.000           3491.600
+EMPLOYMENT                   0.223              0.000            943.282
+loan_amount[t.100]           0.383              0.000            361.889
+loan_amount[t.104]           0.147              0.000          38291.160
+loan_amount[t.106]           0.012              0.000         205521.501
+loan_amount[t.109]           1.167              0.000          10839.464
+loan_amount[t.110]           0.471              0.002            109.698
+loan_amount[t.112]           0.065              0.000             51.343
+loan_amount[t.114]           0.087              0.000            688.871
+loan_amount[t.115]           1.146              0.000          10090.421
+loan_amount[t.116]           0.051              0.000           5068.304
+loan_amount[t.120]           1.011              0.004            283.207
+loan_amount[t.122]           0.099              0.000            542.127
+loan_amount[t.125]           1.204              0.003            438.881
+loan_amount[t.128]           0.021              0.000         536942.427
+loan_amount[t.133]           0.020              0.000         747550.889
+loan_amount[t.134]           0.067              0.000             60.582
+loan_amount[t.135]           0.026              0.000         160779.750
+loan_amount[t.141]           0.998              0.002            514.110
+loan_amount[t.144]           0.713              0.004            124.177
+loan_amount[t.151]           0.004              0.000          60384.233
+loan_amount[t.158]           0.047              0.000           5866.184
+loan_amount[t.168]           0.564              0.001            258.074
+loan_amount[t.17]            0.916              0.001           1187.060
+loan_amount[t.180]           0.272              0.000          13141.311
+loan_amount[t.184]           1.386              0.003            599.237
+loan_amount[t.191]           0.007              0.000         954026.632
+loan_amount[t.200]           0.667              0.002            276.343
+loan_amount[t.201]           0.024              0.000          22955.095
+loan_amount[t.267]           0.098              0.000           4543.604
+loan_amount[t.286]           0.050              0.000        5053286.897
+loan_amount[t.315]           0.398              0.000            937.304
+loan_amount[t.320]           0.013              0.000     1678832376.162
+loan_amount[t.349]           0.002              0.000       10310415.817
+loan_amount[t.35]            0.251              0.000           1759.119
+loan_amount[t.44]            0.420              0.000            694.218
+loan_amount[t.47]            2.118              0.000           9049.253
+loan_amount[t.66]            0.151              0.000           8455.935
+loan_amount[t.70]            0.652              0.002            265.547
+loan_amount[t.74]            0.184              0.000            160.947
+loan_amount[t.75]            0.188              0.000          17521.579
+loan_amount[t.76]            2.382              0.000          12209.270
+loan_amount[t.80]            0.171              0.000            103.487
+loan_amount[t.88]            4.827              0.001          22969.910
+loan_amount[t.95]            0.761              0.001            419.451
+loan_amount[t.96]            0.111              0.000            517.855
+loan_amount[t.97]            0.100              0.000            532.949
+loan_history[t.0]            0.055              0.000            138.881
+loan_history[t.1]            0.250              0.000           1332.417
+LOAN_LOCATION                0.373              0.000         253128.229
+LOAN_LOCATION                2.648              0.000          43017.863
+CANDIDATE_INCOME             1.000              0.998              1.002
+
+                                            Confusion Matrix - Training Data
+
+                                                   The FREQ Procedure
+
+Table of LOAN_APPROVAL_STATUS by pred_class
+
+LOAN_APPROVAL_STATUS |         N |         Y |      Total
+---------------------+-----------+-----------+-----------
+N                    |        22 |         0 |         22
+---------------------+-----------+-----------+-----------
+Y                    |         0 |        38 |         38
+---------------------+-----------+-----------+-----------
+Total                |        22 |        38 |         60
+
+                                            Confusion Matrix - Training Data
+
+TP  FP  TN  FN
+--  --  --  --
+38   0  22   0

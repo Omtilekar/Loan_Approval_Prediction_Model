@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_confusion_matrix",
+  "source_file": "SAS/Loan Prediction.sas",
+  "source_blob_sha": "a7c4351ca1292de4c4256c57f9a8123f2b53a67f",
+  "source_commit": "8355854037c4fe128fd8037c3b5e332a23c6ba5d",
+  "notes": "Sections 10/14/15: fit PROC LOGISTIC, cut-off 0.5 classification DATA step, confusion-matrix PROC FREQ crosstab, and TP/FP/TN/FN via PROC SQL sum(case when...). 60 real inline rows."
+}

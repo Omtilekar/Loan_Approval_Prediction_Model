@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_impute_mode",
+  "source_file": "SAS/Loan Prediction.sas",
+  "source_blob_sha": "a7c4351ca1292de4c4256c57f9a8123f2b53a67f",
+  "source_commit": "8355854037c4fe128fd8037c3b5e332a23c6ba5d",
+  "notes": "Section 8: %impute_mode macro - PROC FREQ out= to tabulate, two PROC SQL 'select ... into :' steps for the modal value, DATA step to fill missing cells. Run on EMPLOYMENT (5 missing cells in the 60-row inline sample), filled with the mode 'No'."
+}

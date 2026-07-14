@@ -1,0 +1,100 @@
+                                     
+---------------------------  --------
+Number of Observations Read        60
+Number of Observations Used        60
+
+                  Response Profile                  
+  Probability modeled is LOAN_APPROVAL_STATUS='Y'   
+
+Ordered Value  LOAN_APPROVAL_STATUS  Total Frequency
+-------------  --------------------  ---------------
+            1  N                                  22
+            2  Y                                  38
+
+             Class Level Information             
+
+Class             Levels  Values                 
+--------------  --------  -----------------------
+GENDER                 3   Female Male           
+MARITAL_STATUS         2  Married Not Married    
+QUALIFICATION          2  Graduate Under Graduate
+EMPLOYMENT             3   No Yes                
+LOAN_LOCATION          3  City Town Village      
+
+                                    
+------------------------------------
+WARNING: The model did not converge.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: LOAN_APPROVAL_STATUS
+
+Criterion     Value
+---------  --------
+AIC          68.443
+-2 Log L     38.443
+SC           99.858
+
+                Analysis of Maximum Likelihood Estimates                
+
+Parameter          Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-----------------  --------  --------------  ---------------  ----------
+Intercept           -1.4282          4.8546           0.0865      0.7686
+GENDER               4.7683          3.1465           2.2965      0.1297
+GENDER               0.6055          1.2039           0.2529      0.6150
+MARITAL_STATUS       0.9412          0.8339           1.2738      0.2590
+QUALIFICATION       -0.3359          1.0305           0.1062      0.7445
+EMPLOYMENT          -1.9851          2.1729           0.8346      0.3610
+EMPLOYMENT          -1.1464          1.7300           0.4392      0.5075
+CANDIDATE_INCOME    -0.0003          0.0003           0.9121      0.3396
+GUARANTEE_INCOME    -0.0001          0.0003           0.0872      0.7678
+LOAN_AMOUNT          0.0060          0.0136           0.1918      0.6615
+LOAN_DURATION       -0.0029          0.0133           0.0487      0.8253
+LOAN_LOCATION        3.7800          1.5118           6.2515      0.0124
+LOAN_LOCATION        3.5728          1.6274           4.8197      0.0281
+loan_history[T.0]   -2.8259          1.9657           2.0667      0.1505
+loan_history[T.1]    1.3941          1.3612           1.0490      0.3057
+
+                         Odds Ratio Estimates                          
+
+Effect             Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+-----------------  --------------  -----------------  -----------------
+GENDER                    117.721              0.247          56126.843
+GENDER                      1.832              0.173             19.398
+MARITAL_STATUS              2.563              0.500             13.140
+QUALIFICATION               0.715              0.095              5.387
+EMPLOYMENT                  0.137              0.002              9.716
+EMPLOYMENT                  0.318              0.011              9.434
+loan_history[t.0]           0.059              0.001              2.792
+loan_history[t.1]           4.032              0.280             58.091
+LOAN_LOCATION              43.818              2.263            848.259
+LOAN_LOCATION              35.615              1.467            864.729
+CANDIDATE_INCOME            1.000              0.999              1.000
+GUARANTEE_INCOME            1.000              0.999              1.000
+LOAN_AMOUNT                 1.006              0.980              1.033
+LOAN_DURATION               0.997              0.971              1.023
+
+                                        Training Data - Predicted Probabilities
+
+  Obs  SME_LOAN_ID_NO  GENDER  MARITAL_STATUS   QUALIFICATION  EMPLOYMENT  LOAN_LOCATION  LOAN_APPROVAL_STATUS  FAMILY_MEMBERS  CANDIDATE_INCOME  GUARANTEE_INCOME  LOAN_AMOUNT  LOAN_DURATION  LOAN_HISTORY  PRED_PROB
+    1  LP001002        Male    Not Married     Graduate        No          City           Y                     0                           5849                 0          132            360             1   0.617181
+    2  LP001003        Male    Married         Graduate        No          Village        N                     1                           4583              1508          128            360             1   0.102313
+    3  LP001005        Male    Married         Graduate        Yes         City           Y                     0                           3000                 0           66            360             1   0.948349
+    4  LP001006        Male    Married         Under Graduate  No          City           Y                     0                           2583              2358          120            360             1   0.912926
+    5  LP001008        Male    Not Married     Graduate        No          City           Y                     0                           6000                 0          141            360             1   0.620591
+    6  LP001011        Male    Married         Graduate        Yes         City           Y                     2                           5417              4196          267            360             1   0.959368
+    7  LP001013        Male    Married         Under Graduate  No          City           Y                     0                           2333              1516           95            360             1   0.911318
+    8  LP001014        Male    Married         Graduate        No          Town           N                     3+                          3036              2504          158            360             0   0.089845
+    9  LP001018        Male    Married         Graduate        No          City           Y                     2                           4006              1526          168            360             1   0.880205
+   10  LP001020        Male    Married         Graduate        No          Town           N                     1                          12841             10968          349            360             1   0.464783
+   11  LP001024        Male    Married         Graduate        No          City           Y                     2                           3200               700           70            360             1    0.84325
+   12  LP001027        Male    Married         Graduate                    City           Y                     2                           2500              1840          109            360             1   0.763281
+   13  LP001028        Male    Married         Graduate        No          City           Y                     2                           3073              8106          200            360             1   0.872857
+   14  LP001029        Male    Not Married     Graduate        No          Village        N                     0                           1853              2840          114            360             1   0.069751
+   15  LP001030        Male    Married         Graduate        No          City           Y                     2                           1299              1086           17            120             1   0.926546
+
+... 45 more observations (showing 15 of 60)
+
