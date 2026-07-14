@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-14T15:59:58.483433+00:00",
+  "_captured_run_id": "r_3a5d0f8b40a9466c8cd6265d02b21a42",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Output dataset train_predictions written with 60 observations.",
+    "NOTE: Wrote train_classification (60 rows, 15 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

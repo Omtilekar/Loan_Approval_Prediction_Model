@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-14T15:59:58.483433+00:00",
+  "_captured_run_id": "r_543165f308dd4ff28226d4374eff0388",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 60 rows from DATALINES.",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

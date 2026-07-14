@@ -1,0 +1,7 @@
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+EMPLOYMENT    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+No                   54     90.00           54        90.00
+Yes                   6     10.00           60       100.00

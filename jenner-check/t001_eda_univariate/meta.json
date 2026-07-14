@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_eda_univariate",
+  "source_file": "SAS/Loan Prediction.sas",
+  "source_blob_sha": "a7c4351ca1292de4c4256c57f9a8123f2b53a67f",
+  "source_commit": "8355854037c4fe128fd8037c3b5e332a23c6ba5d",
+  "notes": "Sections 4-6: variable labeling + %uva_cat (PROC FREQ) and %uva_num (PROC MEANS) univariate EDA on GENDER/MARITAL_STATUS/LOAN_APPROVAL_STATUS/CANDIDATE_INCOME/LOAN_AMOUNT. 60 real rows from Data/TRAINING_DS.csv read inline via DATALINES; hardcoded SAS OnDemand path removed."
+}

@@ -1,0 +1,35 @@
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+Gender    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Female           10     16.95           10        16.95
+Male             49     83.05           59       100.00
+                                                   The FREQ Procedure
+
+                                            Cumulative    Cumulative
+Marital Status    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+Married                  41     68.33           41        68.33
+Not Married              19     31.67           60       100.00
+                                                   The FREQ Procedure
+
+                                                  Cumulative    Cumulative
+Loan Approval Status    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------
+N                              22     36.67           22        36.67
+Y                              38     63.33           60       100.00
+                                                  The MEANS Procedure
+
+ Variable          Label                   N   N Miss          Minimum             Mean           Median           Maximum          Std Dev
+ ------------------------------------------------------------------------------------------------------------------------------------------
+ CANDIDATE_INCOME  Applicant Income       60        0     1299.0000000     4214.3833333     3598.0000000     12841.0000000     2444.5093445
+ ------------------------------------------------------------------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable     Label              N   N Miss        Minimum            Mean          Median         Maximum        Std Dev
+ ------------------------------------------------------------------------------------------------------------------------
+ LOAN_AMOUNT  Loan Amount       58        2     17.0000000     132.0000000     118.0000000     349.0000000     66.6077810
+ ------------------------------------------------------------------------------------------------------------------------
+

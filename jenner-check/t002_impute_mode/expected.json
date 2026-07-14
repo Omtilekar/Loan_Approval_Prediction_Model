@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-14T16:09:22.647654+00:00",
+  "_captured_run_id": "r_2ac068bf0ebc4706bf7a053d890af314",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Macro variable MODE_VAL = No",
+    "NOTE: PROC SQL statement used.",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
